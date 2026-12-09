@@ -1,0 +1,12 @@
+pandas
+pyarrow
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+scikit-learn
+lightgbm
+shap
+joblib
+fastapi
+uvicorn
